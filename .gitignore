@@ -1,0 +1,28 @@
+# Dependencies
+web/node_modules/
+
+# Build output (optional - can include if you want users to build themselves)
+# web/dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
